@@ -424,3 +424,5 @@ MongoDB Atlas is used in both modes.
 ## License & Attribution
 
 Demo project built for Amazon HackOn. Reference product images in `public/reference-images/` are either supplied photos or generated category-themed placeholders. Amazon, AWS, Bedrock, and Nova are trademarks of Amazon.com, Inc. or its affiliates.
+
+> Designed to make product returns smarter, more transparent, and environmentally responsible.
